@@ -17,18 +17,31 @@ Read this before changing anything. The plan is in `docs/DESIGN.md`.
 
 ## What the screen looks like
 
-- Everything is drawn with Canvas 2D at runtime: no images, no sprites, no
-  webfonts, no frameworks, no build step.
-- Dark: void `#07080a`, surface `#0e1116`, line `#1c222c`, text `#e9edf3`.
-- Two identities, two colours, always: **you** is mint `#7df9d0`, **the twin**
-  is violet `#a78bfa`. Never use either for anything else. Danger `#ff5f56`,
-  held-back `#ffb35c`.
-- The doppel field on the home screen is the only ornament. It shows one
-  quantity — how close the twin is — as two point clouds converging. If that
-  number stops being honest, delete the visual.
-- Labels are tracked uppercase, 10.5px. Every number is monospace and
-  tabular. Questions are sentence case and readable; they are not labels.
-- Phone first, 520px maximum, one decision per screen.
+The app is currently a **wireframe**: greyscale, boxes, rules and labels,
+waiting for a real design template. Treat that as a stage, not a style.
+
+- Greyscale only. Paper `#f3f3f1`, box `#ffffff`, ink `#16181a`, rules
+  `#c6c8c6`. No hue anywhere — the moment a colour appears, someone will
+  mistake the wireframe for a design.
+- The two identities differ by **form, not colour**: you is a solid fill and a
+  dot, the twin is a dashed border, a diagonal hatch and an open square. When
+  the design template lands it may give them colours; the shapes must still
+  work without.
+- Type is where this skin is allowed to have an opinion: **Space Grotesk**
+  (variable) for voice — headlines tight at -0.05em — and **IBM Plex Mono**
+  for anything measured, labelled, annotated or typed by a player. Both
+  self-hosted in `assets/fonts`; no request ever leaves for a font CDN.
+- Everything else is drawn with Canvas 2D at runtime: no images, no sprites,
+  no frameworks, no build step. The doppel field is a labelled placeholder
+  slot — dashed bounds, corner ticks, one honest quantity — and it does not
+  animate. Wireframes do not animate.
+- The 24px layout grid stays faintly visible, and the frame edges are dashed,
+  so nobody signs this off as finished.
+- Labels are 10px mono, uppercase, tracked. Every number is mono and tabular.
+  Questions are sentence case and large; they are not labels.
+- Phone first, 460px maximum, one decision per screen.
+- Replacing this skin should mean replacing `assets/css/app.css` and the
+  drawing in `assets/js/viz.js`, and nothing else.
 
 ## Engineering rules
 

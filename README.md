@@ -28,6 +28,10 @@ its reveal and tells · verdict links back to the owner · fool rate, levels and
 the honest held-back check · the €2.99 Couples-pack interest probe · Dutch and
 English · delete everything.
 
+The visual layer is deliberately a **greyscale wireframe**: structure, hierarchy
+and copy, with the two identities told apart by fill and border rather than by
+colour. It is meant to be handed to a design template later.
+
 ## What is deliberately missing
 
 No server, no payments, no group chat, no blockchain, no model call. Those
@@ -37,13 +41,15 @@ start in Phase 2, and only if the Phase 1 gates in `docs/DESIGN.md` are met.
 
 ```
 index.html
-assets/css/app.css
+assets/css/app.css         wireframe skin — the file a design template replaces
+assets/css/fonts.css       self-hosted Space Grotesk + IBM Plex Mono
+assets/fonts/              woff2, latin + latin-ext, 96 KB
 assets/js/  app.js        screens and routing
             twin.js       the twin engine (the part the API replaces)
             questions.js  question bank, NL + EN, and the friend tells
             store.js      state, fool rate, levels, held-back answers
             share.js      round and verdict links
-            viz.js        the doppel field, Canvas 2D
+            viz.js        the doppel field, Canvas 2D placeholder
             i18n.js       every player-visible string
             util.js       seeded RNG, encoding
 docs/DESIGN.md            the plan, the weakness, the numbers
