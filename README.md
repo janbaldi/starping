@@ -37,10 +37,19 @@ colour. It is meant to be handed to a design template later.
 No server, no payments, no group chat, no blockchain, no model call. Those
 start in Phase 2, and only if the Phase 1 gates in `docs/DESIGN.md` are met.
 
+## Manual
+
+`manual.html` is the operating manual: the loop, the scoring, how the twin
+actually learns, what is stored, the safety rules, and a handover brief for
+whoever replaces the wireframe. Open it in a browser, or print it to PDF. It is
+self-contained — fonts are embedded, so it reads the same mailed to someone who
+has never seen this repository.
+
 ## Layout
 
 ```
 index.html
+manual.html                the operating manual, self-contained
 assets/css/app.css         wireframe skin — the file a design template replaces
 assets/css/fonts.css       self-hosted Space Grotesk + IBM Plex Mono
 assets/fonts/              woff2, latin + latin-ext, 96 KB
