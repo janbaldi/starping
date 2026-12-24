@@ -1,0 +1,236 @@
+// Dutch and English, no paragraphs during play.
+export const STRINGS = {
+  en: {
+    tagline: 'Raise an AI twin of yourself until your best friend cannot tell.',
+    gate_1: 'Your answers are rewritten by an AI. Every round ends by showing which answer was the AI.',
+    gate_2: 'You can only train a twin of yourself. Twins never leave this game.',
+    gate_3: 'This preview keeps everything on your phone. One button deletes all of it.',
+    gate_age: 'I am 18 or older and I understand an AI will imitate me',
+    gate_start: 'Start',
+    gate_privacy: 'What we store',
+
+    name_title: 'What do your friends call you?',
+    name_hint: 'A first name or a nickname. No last name, no email, no address.',
+    name_ph: 'e.g. Lotte',
+    next: 'Next',
+    back: 'Back',
+    save: 'Save',
+    skip: 'Skip',
+    done: 'Done',
+
+    onboard_title: 'Five questions, your own words',
+    onboard_sub: 'Write how you would actually text it. Typos welcome.',
+    answer_ph: 'Type it the way you would send it',
+    q_of: 'Question {a} of {b}',
+
+    home_hello: 'Your twin',
+    home_foolrate: 'Fool rate',
+    home_level: 'Level',
+    home_lessons: 'Lessons',
+    home_guesses: 'Guesses',
+    home_locked: 'after {n} guesses',
+    home_cta: "Today's 2 minutes",
+    home_cta_done: 'Done today. Train again anyway',
+    home_share: 'Test it on a friend',
+    home_check: 'Honest check',
+    home_settings: 'Settings',
+    home_nextlevel: 'Next: {level} at {n} guesses',
+
+    step_teach: 'Teach',
+    step_correct: 'Correct',
+    step_test: 'Test',
+
+    teach_title: 'Teach',
+    teach_holdout: 'Held back from training. Used only to check the twin.',
+    teach_holdout_short: 'Held back',
+
+    correct_title: 'Correct',
+    correct_sub: 'Your twin wrote these. Keep or kill.',
+    correct_me: "That's me",
+    correct_never: "I'd never say that",
+    correct_rewrite: 'Write what you would have said',
+    correct_rewrite_hint: 'This becomes the twin\'s new reference for this question.',
+    correct_why: 'What the twin was given',
+
+    share_title: 'Test',
+    share_sub: 'Friends see your real answer next to the twin\'s and pick the real one. No account needed.',
+    share_make: 'Make the link',
+    share_wa: 'Send on WhatsApp',
+    share_copy: 'Copy link',
+    share_copied: 'Copied',
+    share_note: 'The link carries the answers in this round only. Nothing else.',
+
+    guess_title: 'Which one is really {name}?',
+    guess_sub: 'One of these was written by an AI twin. Pick the human.',
+    guess_a: 'This one',
+    guess_reveal_right: 'Correct. That was really {name}.',
+    guess_reveal_wrong: 'Nope. That was the AI.',
+    guess_score: 'You spotted {a} of {b}.',
+    tells_title: 'What gave the AI away?',
+    tells_sub: 'Pick up to two. This becomes {name}\'s next lesson.',
+    verdict_send: 'Send the result to {name}',
+    verdict_sub: 'They only see how many you got right, and your tells.',
+    make_yours: 'Now make your own twin',
+
+    inbox_title: 'A friend played',
+    inbox_body: '{n} guesses came back. Fooled: {f}.',
+    inbox_tells: 'They said the twin was:',
+    inbox_apply: 'Add to lessons',
+
+    check_title: 'Honest check',
+    check_sub: 'Answers we held back were never used to build the twin. Comparing them is the only honest test.',
+    check_early: 'First 3 lessons',
+    check_late: 'From lesson 10',
+    check_none: 'Not enough guesses yet. Needs {n}.',
+    check_holdouts: 'Held back: {n} answers',
+
+    couples_title: 'Couples pack',
+    couples_sub: 'Questions only a partner can answer. Who knows who better, and can your twin pass as you to them?',
+    couples_cta: 'Get it for €2.99',
+    couples_soon_title: 'Honestly: not built yet',
+    couples_soon: 'There is nothing to buy. We count the taps to see if this is worth building. You were counted. Thank you.',
+    couples_counted: 'Counted {n}x',
+
+    set_title: 'Settings',
+    set_lang: 'Language',
+    set_name: 'Name friends see',
+    set_privacy: 'What we store',
+    set_privacy_body: 'On this device only: your name, your answers, your corrections, your friends\' tells and your guess counts. No account, no server, no analytics, no cookies. A share link carries only that round\'s answers.',
+    set_delete: 'Delete everything',
+    set_delete_confirm: 'Delete your twin, your answers and your score. This cannot be undone.',
+    set_delete_yes: 'Yes, delete everything',
+    set_deleted: 'Deleted. Nothing is left.',
+
+    empty_round: 'Teach the twin a few answers first.',
+    reveal_which: 'AI',
+    reveal_real: 'Real',
+    you: 'You',
+    twin: 'Twin',
+    picked: 'your pick',
+    home_sub: '{a} answers · {b} fixes',
+    home_tells: '{n} tells'
+  },
+  nl: {
+    tagline: 'Train een AI-tweeling van jezelf tot je beste vriend het verschil niet ziet.',
+    gate_1: 'Een AI herschrijft jouw antwoorden. Elke ronde eindigt met tonen welk antwoord de AI was.',
+    gate_2: 'Je kan alleen een tweeling van jezelf trainen. Tweelingen verlaten dit spel nooit.',
+    gate_3: 'Deze preview houdt alles op je telefoon. Eén knop wist alles.',
+    gate_age: 'Ik ben 18 of ouder en ik begrijp dat een AI mij zal imiteren',
+    gate_start: 'Starten',
+    gate_privacy: 'Wat we bewaren',
+
+    name_title: 'Hoe noemen je vrienden je?',
+    name_hint: 'Een voornaam of bijnaam. Geen achternaam, geen e-mail, geen adres.',
+    name_ph: 'bv. Lotte',
+    next: 'Verder',
+    back: 'Terug',
+    save: 'Bewaren',
+    skip: 'Overslaan',
+    done: 'Klaar',
+
+    onboard_title: 'Vijf vragen, in je eigen woorden',
+    onboard_sub: 'Schrijf zoals je het echt zou typen. Typfouten mogen.',
+    answer_ph: 'Typ het zoals je het zou versturen',
+    q_of: 'Vraag {a} van {b}',
+
+    home_hello: 'Jouw tweeling',
+    home_foolrate: 'Foppercentage',
+    home_level: 'Niveau',
+    home_lessons: 'Lessen',
+    home_guesses: 'Gokken',
+    home_locked: 'na {n} gokken',
+    home_cta: 'Je 2 minuten van vandaag',
+    home_cta_done: 'Vandaag gedaan. Toch nog trainen',
+    home_share: 'Test op een vriend',
+    home_check: 'Eerlijke check',
+    home_settings: 'Instellingen',
+    home_nextlevel: 'Volgende: {level} vanaf {n} gokken',
+
+    step_teach: 'Leren',
+    step_correct: 'Verbeteren',
+    step_test: 'Testen',
+
+    teach_title: 'Leren',
+    teach_holdout: 'Niet gebruikt om te trainen. Enkel om de tweeling te controleren.',
+    teach_holdout_short: 'Achtergehouden',
+
+    correct_title: 'Verbeteren',
+    correct_sub: 'Dit schreef je tweeling. Houden of killen.',
+    correct_me: 'Dat ben ik',
+    correct_never: 'Dat zou ik nooit zeggen',
+    correct_rewrite: 'Schrijf wat jij zou zeggen',
+    correct_rewrite_hint: 'Dit wordt de nieuwe referentie voor deze vraag.',
+    correct_why: 'Wat de tweeling kreeg',
+
+    share_title: 'Testen',
+    share_sub: 'Vrienden zien jouw echte antwoord naast dat van de tweeling en kiezen de echte. Geen account nodig.',
+    share_make: 'Maak de link',
+    share_wa: 'Stuur via WhatsApp',
+    share_copy: 'Kopieer link',
+    share_copied: 'Gekopieerd',
+    share_note: 'De link bevat alleen de antwoorden van deze ronde. Niets anders.',
+
+    guess_title: 'Welke is echt {name}?',
+    guess_sub: 'Eén hiervan is geschreven door een AI-tweeling. Kies de mens.',
+    guess_a: 'Deze',
+    guess_reveal_right: 'Juist. Dat was echt {name}.',
+    guess_reveal_wrong: 'Nee. Dat was de AI.',
+    guess_score: 'Je had er {a} van {b}.',
+    tells_title: 'Waaraan verraadde de AI zich?',
+    tells_sub: 'Kies er maximaal twee. Dit wordt de volgende les van {name}.',
+    verdict_send: 'Stuur het resultaat naar {name}',
+    verdict_sub: 'Ze zien enkel hoeveel je juist had en je tips.',
+    make_yours: 'Maak nu je eigen tweeling',
+
+    inbox_title: 'Een vriend speelde',
+    inbox_body: '{n} gokken terug. Gefopt: {f}.',
+    inbox_tells: 'Ze vonden de tweeling:',
+    inbox_apply: 'Toevoegen aan lessen',
+
+    check_title: 'Eerlijke check',
+    check_sub: 'Achtergehouden antwoorden zijn nooit gebruikt om de tweeling te bouwen. Enkel die vergelijking is eerlijk.',
+    check_early: 'Eerste 3 lessen',
+    check_late: 'Vanaf les 10',
+    check_none: 'Nog te weinig gokken. Nodig: {n}.',
+    check_holdouts: 'Achtergehouden: {n} antwoorden',
+
+    couples_title: 'Koppelpakket',
+    couples_sub: 'Vragen die alleen een partner kan beantwoorden. Wie kent wie beter, en raakt jouw tweeling erdoor?',
+    couples_cta: 'Nu voor €2,99',
+    couples_soon_title: 'Eerlijk: nog niet gebouwd',
+    couples_soon: 'Er valt niets te kopen. We tellen de taps om te zien of dit het waard is. Jij bent geteld. Dankjewel.',
+    couples_counted: '{n}x geteld',
+
+    set_title: 'Instellingen',
+    set_lang: 'Taal',
+    set_name: 'Naam die vrienden zien',
+    set_privacy: 'Wat we bewaren',
+    set_privacy_body: 'Alleen op dit toestel: je naam, je antwoorden, je verbeteringen, de tips van je vrienden en je gokaantallen. Geen account, geen server, geen analytics, geen cookies. Een deellink bevat enkel de antwoorden van die ronde.',
+    set_delete: 'Alles wissen',
+    set_delete_confirm: 'Wist je tweeling, je antwoorden en je score. Dit kan niet terug.',
+    set_delete_yes: 'Ja, wis alles',
+    set_deleted: 'Gewist. Er blijft niets over.',
+
+    empty_round: 'Leer de tweeling eerst een paar antwoorden.',
+    reveal_which: 'AI',
+    reveal_real: 'Echt',
+    you: 'Jij',
+    twin: 'Tweeling',
+    picked: 'jouw keuze',
+    home_sub: '{a} antwoorden · {b} fixes',
+    home_tells: '{n} tips'
+  }
+};
+
+export function makeT(lang) {
+  return (key, vars) => {
+    let s = (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.en[key] || key;
+    if (vars) for (const k in vars) s = s.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k]);
+    return s;
+  };
+}
+
+export const LEVEL_NAMES = {
+  en: { strangers: 'strangers', friends: 'friends', bestfriend: 'best friend', partner: 'partner', groupchat: 'group chat' },
+  nl: { strangers: 'vreemden', friends: 'vrienden', bestfriend: 'beste vriend', partner: 'partner', groupchat: 'groepschat' }
+};
